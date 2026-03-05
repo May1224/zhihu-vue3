@@ -1,5 +1,37 @@
-# Vue 3 + Vite
+# zhihu-vue3
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+一个基于 **Vue3** 实现的简单仿知乎前端项目，用于练习 Vue3 相关技术。项目实现了知乎页面的一些基础功能，例如文章列表展示、文章详情等。该项目主要用于学习 **Vue3 组件开发、路由管理以及前端项目结构组织**。
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+---
+
+## 技术栈
+
+- Vue3
+- Vite
+- Vue Router
+- Element Plus
+- Axios
+
+---
+
+## 功能
+
+目前实现的主要功能：
+
+- 首页文章列表展示
+- 文章详情页面
+- 页面路由跳转
+- 基本组件布局
+- 简单数据请求
+
+---
+
+## 项目结构
+src  
+├── api # 接口请求  
+├── assets # 静态资源  
+├── components # 公共组件  
+├── router # 路由配置  
+├── views # 页面  
+├── App.vue  
+└── main.js  
